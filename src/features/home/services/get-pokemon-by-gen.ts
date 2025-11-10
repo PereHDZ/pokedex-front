@@ -4,6 +4,7 @@ import type { Pokemon } from '../../../types/pokemon/pokemon';
 const GET_POKEMON_BY_GEN = `
   query GetPokemonByGen($gen: String) {
     pokemons(gen: $gen) {
+      id
       dexNum
       name {
         es

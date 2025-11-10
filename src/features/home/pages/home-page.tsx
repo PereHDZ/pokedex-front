@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import type { Pokemon } from "../../../types/pokemon/pokemon";
 import { getPokemonByGen } from "../services/get-pokemon-by-gen";
 import { toast } from "sonner";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { GENS } from "../utils/constants";
 
 export function HomePage() {
   const [pokemons, setPokemons] = useState<Pick<Pokemon, 'dexNum' | 'name' | 'typing'>[] | undefined >([]);
@@ -27,6 +29,20 @@ export function HomePage() {
   console.log('pokemon: ', pokemons)
 
   return (
-    <h1>Home</h1>
+    <Tabs
+      value={gen}
+      onValueChange={(v) => {if (!loading) setGen(v)}}
+    >
+      <TabsList className='grid w-full grid-cols-9'>
+        {Object.entries(GENS).map(([key, value]) => (
+          <TabsTrigger
+            key={key}
+            value={value}
+            className='text-xs lg:text-sm h-12 lg:h-16 py-3'>
+              {`Gen ${key}`}
+          </TabsTrigger>
+        ))}
+      </TabsList>
+    </Tabs>
   );
 }
