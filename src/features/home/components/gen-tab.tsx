@@ -20,7 +20,7 @@ export function GenTab({ gen, pokemons }: Props) {
       <CardContent>
         <div className='grid grid-cols-1 sm:grid-cols-3 md:grid-cols-6 lg:grid-cols-9 xl:grid-cols-10 gap-3'>
           {pokemons?.map((pokemon) => (
-            <PokemonCard key={pokemon.dexNum} pokemon={pokemon} />
+            <PokemonCard key={pokemon.dexNum} pokemon={pokemon} gen={gen}/>
           ))}
         </div>
       </CardContent>

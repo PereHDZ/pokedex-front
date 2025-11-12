@@ -6,7 +6,6 @@ interface Props {
 }
 
 export function PokemonCardHeader({ typing }: Props) {
-  console.log('typing: ', typing)
   return (
     <CardHeader className='flex flex-row items-center gap-0 p-2 space-y-0'>
       {typing.map((type) => (
