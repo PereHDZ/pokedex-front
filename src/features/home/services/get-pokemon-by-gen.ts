@@ -18,7 +18,6 @@ const GET_POKEMON_BY_GEN = `
 `;
 
 export const getPokemonByGen = async (gen: string) => {
-  console.log('gen: ', gen)
   const data = await fetchAPI<{ pokemons: Pick<Pokemon, 'dexNum' | 'name' | 'typing'>[] | undefined }>(GET_POKEMON_BY_GEN, { gen });
   return data.pokemons
 }

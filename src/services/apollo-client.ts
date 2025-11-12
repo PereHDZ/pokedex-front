@@ -4,10 +4,6 @@ export const fetchAPI = async <T = any>(
 ): Promise<T> => {
   const body = variables ? { query, variables } : { query };
 
-  console.log('GraphQL request payload:', JSON.stringify(body, null, 2));
-
-  console.log('graphql url: ', import.meta.env.VITE_GRAPHQL_URL)
-
   const response = await fetch(import.meta.env.VITE_GRAPHQL_URL, {
     method: 'POST',
     headers: {
