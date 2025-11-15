@@ -9,7 +9,7 @@ export function PokemonCardFooter({ pokemon }: Props) {
   return (
     <CardFooter className={`
       ${pokemon.typing[0].name} 
-      text-[10px]
+      text-[9px]
       text-white
       flex justify-between items-center
       w-full overflow-hidden

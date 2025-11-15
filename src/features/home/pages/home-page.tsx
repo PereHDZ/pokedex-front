@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { GENS } from "../utils/constants";
 import { GenTab } from "../components/gen-tab";
+import { Button } from "@/components/ui/button";
 
 export function HomePage() {
   const [pokemons, setPokemons] = useState<Pick<Pokemon, 'dexNum' | 'name' | 'typing'>[] | undefined >([]);
@@ -33,16 +34,28 @@ export function HomePage() {
       onValueChange={(v) => {if (!loading) setGen(v)}}
       className='w-full'
     >
-      <TabsList className='grid w-full grid-cols-9'>
+    <div 
+      className="flex flex-col gap-4 w-full mb-4
+      sm:flex-row sm:items-center"
+    >
+      <TabsList 
+        className='
+        grid grid-cols-4 gap-1 
+        w-full
+        sm:grid-cols-9 sm:flex-1
+        '
+      >
         {Object.entries(GENS).map(([key, value]) => (
-          <TabsTrigger
-            key={key}
-            value={value}
-            >
-              {`Gen ${key}`}
+          <TabsTrigger key={key} value={value}>
+            {`Gen ${key}`}
           </TabsTrigger>
         ))}
       </TabsList>
+
+      <Button variant='outline' className="w-full sm:w-auto mt-6 sm:mt-0 sm:ml-4">
+        Manage Teams
+      </Button>
+    </div>
 
       {Object.entries(GENS).map(([key, value]) => (
         <TabsContent value={value} >
