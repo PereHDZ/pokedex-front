@@ -10,7 +10,6 @@ interface Props {
 }
 
 export function PokemonCard({ pokemon, gen }: Props) {
-  console.log('pokemon: ', pokemon)
   return (
     <Card className='overflow-hidden'>
       <PokemonCardHeader typing={pokemon.typing} />

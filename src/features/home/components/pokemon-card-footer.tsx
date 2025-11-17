@@ -9,11 +9,11 @@ export function PokemonCardFooter({ pokemon }: Props) {
   return (
     <CardFooter className={`
       ${pokemon.typing[0].name} 
-      text-[9px]
+      text-[7px]
       text-white
       flex justify-between items-center
       w-full overflow-hidden
-      px-2 py-1
+      px-1.5 py-1
       rounded-b-xl
     `}>
       <span>#{pokemon.dexNum}</span>

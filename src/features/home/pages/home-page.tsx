@@ -3,7 +3,7 @@ import type { Pokemon } from "../../../types/pokemon/pokemon";
 import { getPokemonByGen } from "../services/get-pokemon-by-gen";
 import { toast } from "sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { GENS } from "../utils/constants";
+import { GEN_DATA } from "../utils/constants";
 import { GenTab } from "../components/gen-tab";
 import { Button } from "@/components/ui/button";
 
@@ -45,8 +45,8 @@ export function HomePage() {
         sm:grid-cols-9 sm:flex-1
         '
       >
-        {Object.entries(GENS).map(([key, value]) => (
-          <TabsTrigger key={key} value={value}>
+        {Object.entries(GEN_DATA).map(([key, value]) => (
+          <TabsTrigger key={key} value={value.value}>
             {`Gen ${key}`}
           </TabsTrigger>
         ))}
@@ -57,9 +57,9 @@ export function HomePage() {
       </Button>
     </div>
 
-      {Object.entries(GENS).map(([key, value]) => (
-        <TabsContent value={value} >
-          <GenTab gen={gen} pokemons={pokemons} key={key}/>
+      {Object.entries(GEN_DATA).map(([key, value]) => (
+        <TabsContent value={value.value} >
+          <GenTab gen={value.value} pokemons={pokemons} key={key}/>
         </TabsContent>
       ))}
     </Tabs>

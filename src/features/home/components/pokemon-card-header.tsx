@@ -7,7 +7,7 @@ interface Props {
 
 export function PokemonCardHeader({ typing }: Props) {
   return (
-    <CardHeader className='flex flex-row items-center gap-0 p-2 space-y-0'>
+    <CardHeader className='flex flex-row items-center gap-0 p-0 pt-1 pl-1 space-y-0'>
       {typing.map((type) => (
         <div className={`icon ${type.name} w-4 h-4 m-0`}>
           <img 
