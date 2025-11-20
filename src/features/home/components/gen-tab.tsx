@@ -10,7 +10,8 @@ interface Props {
 }
 
 export function GenTab({ gen, pokemons }: Props) {
- const genInfo = Object.values(GEN_DATA).find(g => g.value === gen)!;
+  const genInfo = Object.values(GEN_DATA).find(g => g.value === gen)!;
+
   return (
     <Card>
       <CardHeader className=''>
@@ -22,7 +23,11 @@ export function GenTab({ gen, pokemons }: Props) {
       <CardContent>
         <div className='grid grid-cols-3 sm:grid-cols-3 md:grid-cols-7 lg:grid-cols-9 xl:grid-cols-15 gap-3'>
           {pokemons?.map((pokemon) => (
-            <PokemonCard key={pokemon.dexNum} pokemon={pokemon} gen={gen}/>
+            <PokemonCard 
+              key={pokemon.dexNum} 
+              pokemon={pokemon} 
+              gen={gen}
+            />
           ))}
         </div>
       </CardContent>
