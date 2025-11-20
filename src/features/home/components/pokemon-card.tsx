@@ -7,7 +7,7 @@ import { useNavigate } from "react-router-dom";
 import { POKEMON_URL } from "@/utils/url";
 
 interface Props {
-  pokemon: Pick<Pokemon, 'dexNum' | 'name' | 'typing'>
+  pokemon: Pick<Pokemon, 'identification' | 'dexNum' | 'name' | 'typing'>
   gen: string;
 }
 
@@ -24,7 +24,7 @@ export function PokemonCard({ pokemon, gen }: Props) {
       hover:shadow-xl
       hover:scale-105
       '
-      onClick={() => navigate(`${POKEMON_URL}/${pokemon.name.en}`)}
+      onClick={() => navigate(`${POKEMON_URL}/${pokemon.identification}`)}
     >
       <PokemonCardHeader typing={pokemon.typing} />
       <PokemonCardContent dexNum={pokemon.dexNum} gen={gen} />

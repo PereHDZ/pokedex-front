@@ -10,7 +10,7 @@ export function AppRoutes() {
         <Route path={ INDEX_URL } element={ <Navigate to={ HOME_URL } replace /> } />
         <Route path={ HOME_URL } element={ <HomePage /> } />
         <Route path={ POKEMON_URL } element={ <Outlet /> }>
-          <Route path=':pokemonName' element={ <PokemonPage /> } />
+          <Route path=':pokemonIdentification' element={ <PokemonPage /> } />
         </Route>
       </Route>
     </Routes>
