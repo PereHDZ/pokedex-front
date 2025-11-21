@@ -22,92 +22,185 @@
     margin: 20%;
 }
 
+:root {
+    --bug: #92BC2C;
+    --dark: #595761;
+    --dragon: #0C69C8;
+    --electric: #F2D94E;
+    --fire: #FBA54C;
+    --fairy: #EE90E6;
+    --fighting: #D3425F;
+    --flying: #A1BBEC;
+    --ghost: #5F6DBC;
+    --grass: #5FBD58;
+    --ground: #DA7C4D;
+    --ice: #75D0C1;
+    --normal: #A0A29F;
+    --poison: #B763CF;
+    --psychic: #FA8581;
+    --rock: #C9BB8A;
+    --steel: #5695A3;
+    --water: #539DDF;
+    --bug-light: color-mix(in srgb, var(--bug) 50%, white);
+    --dark-light: color-mix(in srgb, var(--dark) 50%, white);
+    --dragon-light: color-mix(in srgb, var(--dragon) 50%, white);
+    --electric-light: color-mix(in srgb, var(--electric) 50%, white);
+    --fire-light: color-mix(in srgb, var(--fire) 50%, white);
+    --fairy-light: color-mix(in srgb, var(--fairy) 50%, white);
+    --fighting-light: color-mix(in srgb, var(--fighting) 50%, white);
+    --flying-light: color-mix(in srgb, var(--flying) 50%, white);
+    --ghost-light: color-mix(in srgb, var(--ghost) 50%, white);
+    --grass-light: color-mix(in srgb, var(--grass) 50%, white);
+    --ground-light: color-mix(in srgb, var(--ground) 50%, white);
+    --ice-light: color-mix(in srgb, var(--ice) 50%, white);
+    --normal-light: color-mix(in srgb, var(--normal) 50%, white);
+    --poison-light: color-mix(in srgb, var(--poison) 50%, white);
+    --psychic-light: color-mix(in srgb, var(--psychic) 50%, white);
+    --rock-light: color-mix(in srgb, var(--rock) 50%, white);
+    --steel-light: color-mix(in srgb, var(--steel) 50%, white);
+    --water-light: color-mix(in srgb, var(--water) 50%, white);
+}
+
 .bug {
-    background: #92BC2C;
-    /* box-shadow: 0 0 20px #92BC2C; */
+    background: var(--bug);
+}
+
+.bug-light {
+    background: var(--bug-light);
 }
 
 .dark {
-    background: #595761;
-    /* box-shadow: 0 0 20px #595761; */
+    background: var(--dark);
+}
+
+.dark-light {
+    background: var(--dark-light);
 }
 
 .dragon {
-    background: #0C69C8;
-    /* box-shadow: 0 0 20px #0C69C8; */
+    background: var(--dragon);
+}
+
+.dragon-light {
+    background: var(--dragon-light);
 }
 
 .electric {
-    background: #F2D94E;
-    /* box-shadow: 0 0 20px #F2D94E; */
+    background: var(--electric);
+}
+
+.electric-light {
+    background: var(--electric-light);
 }
 
 .fire {
-    background: #FBA54C;
-    /* box-shadow: 0 0 20px #FBA54C; */
+    background: var(--fire);
+}
+
+.fire-light {
+    background: var(--fire-light);
 }
 
 .fairy {
-    background: #EE90E6;
-    /* box-shadow: 0 0 20px #EE90E6; */
+    background: var(--fairy);
+}
+
+.fairy-light {
+    background: var(--fairy-light);
 }
 
 .fighting {
-    background: #D3425F;
-    /* box-shadow: 0 0 20px #D3425F; */
+    background: var(--fighting);
+}
+
+.fighting-light {
+    background: var(--fighting-light);
 }
 
 .flying {
-    background: #A1BBEC;
-    /* box-shadow: 0 0 20px #A1BBEC; */
+    background: var(--flying);
+}
+
+.flying-light {
+    background: var(--flying-light);
 }
 
 .ghost {
-    background: #5F6DBC;
-    /* box-shadow: 0 0 20px #5F6DBC; */
+    background: var(--ghost);
+}
+
+.ghost-light {
+    background: var(--ghost-light);
 }
 
 .grass {
-    background: #5FBD58;
-    /* box-shadow: 0 0 20px #5FBD58; */
+    background: var(--grass);
+}
+
+.grass-light {
+    background: var(--grass-light);
 }
 
 .ground {
-    background: #DA7C4D;
-    /* box-shadow: 0 0 20px #DA7C4D; */
+    background: var(--ground);
+}
+
+.ground-light {
+    background: var(--ground-light);
 }
 
 .ice {
-    background: #75D0C1;
-    /* box-shadow: 0 0 20px #75D0C1; */
+    background: var(--ice);
+}
+
+.ice-light {
+    background: var(--ice-light);
 }
 
 .normal {
-    background: #A0A29F;
-    /* box-shadow: 0 0 20px #A0A29F; */
+    background: var(--normal);
+}
+
+.normal-light {
+    background: var(--normal-light);
 }
 
 .poison {
-    background: #B763CF;
-    /* box-shadow: 0 0 20px #B763CF; */
+    background: var(--poison);
+}
+
+.poison-light {
+    background: var(--poison-light);
 }
 
 .psychic {
-    background: #FA8581;
-    /* box-shadow: 0 0 20px #FA8581; */
+    background: var(--psychic);
+}
+
+.psychic-light {
+    background: var(--psychic-light);
 }
 
 .rock {
-    background: #C9BB8A;
-    /* box-shadow: 0 0 20px #C9BB8A; */
+    background: var(--rock);
+}
+
+.rock-light {
+    background: var(--rock-light);
 }
 
 .steel {
-    background: #5695A3;
-    /* box-shadow: 0 0 20px #5695A3; */
+    background: var(--steel);
+}
+
+.steel-light {
+    background: var(--steel-light);
 }
 
 .water {
-    background: #539DDF;
-    /* box-shadow: 0 0 20px #539DDF; */
+    background: var(--water);
+}
+
+.water-light {
+    background: var(--water-light);
 }

@@ -1,9 +1,10 @@
-import { Card, CardHeader } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { getPokemon } from "../services/get-pokemon";
 import type { Pokemon } from "@/types/pokemon/pokemon";
 import { toast } from "sonner";
+import { PokemonPageHeader } from "../components/header/pokemon-page-header";
 
 export function PokemonPage() {
   const { pokemonIdentification } = useParams();
@@ -27,18 +28,23 @@ export function PokemonPage() {
     fetchPokemon()
   }, [pokemonIdentification])
 
-  console.log('pokemonIdentification', pokemonIdentification)
-  console.log('pokemon: ', pokemon);
+
+  if (!pokemon) return;
 
   return (
-    <>
-      {pokemon && (
-        <Card>
-          <CardHeader>
-
-          </CardHeader>
-        </Card>
-      )}
-    </>
+    <div className="flex flex-col gap-4">
+      <Card>
+        <PokemonPageHeader 
+          dexNum={pokemon.dexNum}
+          name={pokemon.name.en}
+          typeName={pokemon.typing[0].name}
+          loading={loading}
+          setLoading={setLoading}
+        />
+      </Card>
+      <Card>
+        iugivbb
+      </Card>
+    </div>
   )
 }
