@@ -65,12 +65,20 @@
     background: var(--bug);
 }
 
+.border-bug {
+    border-color: var(--bug);
+}
+
 .bug-light {
     background: var(--bug-light);
 }
 
 .dark {
     background: var(--dark);
+}
+
+.border-dark {
+    border-color: var(--dark);
 }
 
 .dark-light {
@@ -81,12 +89,20 @@
     background: var(--dragon);
 }
 
+.border-dragon {
+    border-color: var(--dragon);
+}
+
 .dragon-light {
     background: var(--dragon-light);
 }
 
 .electric {
     background: var(--electric);
+}
+
+.border-electric {
+    border-color: var(--electric);
 }
 
 .electric-light {
@@ -97,12 +113,20 @@
     background: var(--fire);
 }
 
+.border-fire {
+    border-color: var(--fire);
+}
+
 .fire-light {
     background: var(--fire-light);
 }
 
 .fairy {
     background: var(--fairy);
+}
+
+.border-fairy {
+    border-color: var(--fairy);
 }
 
 .fairy-light {
@@ -113,12 +137,20 @@
     background: var(--fighting);
 }
 
+.border-fighting {
+    border-color: var(--fighting);
+}
+
 .fighting-light {
     background: var(--fighting-light);
 }
 
 .flying {
     background: var(--flying);
+}
+
+.border-flying {
+    border-color: var(--flying);
 }
 
 .flying-light {
@@ -129,12 +161,20 @@
     background: var(--ghost);
 }
 
+.border-ghost {
+    border-color: var(--ghost);
+}
+
 .ghost-light {
     background: var(--ghost-light);
 }
 
 .grass {
     background: var(--grass);
+}
+
+.border-grass {
+    border-color: var(--grass);
 }
 
 .grass-light {
@@ -145,12 +185,20 @@
     background: var(--ground);
 }
 
+.border-ground {
+    border-color: var(--ground);
+}
+
 .ground-light {
     background: var(--ground-light);
 }
 
 .ice {
     background: var(--ice);
+}
+
+.border-ice {
+    border-color: var(--ice);
 }
 
 .ice-light {
@@ -161,12 +209,20 @@
     background: var(--normal);
 }
 
+.border-normal {
+    border-color: var(--normal);
+}
+
 .normal-light {
     background: var(--normal-light);
 }
 
 .poison {
     background: var(--poison);
+}
+
+.border-poison {
+    border-color: var(--poison)
 }
 
 .poison-light {
@@ -177,12 +233,20 @@
     background: var(--psychic);
 }
 
+.border-psychic {
+    border-color: var(--psychic);
+}
+
 .psychic-light {
     background: var(--psychic-light);
 }
 
 .rock {
     background: var(--rock);
+}
+
+.border-rock {
+    border-color: var(--rock);
 }
 
 .rock-light {
@@ -193,12 +257,20 @@
     background: var(--steel);
 }
 
+.border-steel {
+    border-color: var(--steel);
+}
+
 .steel-light {
     background: var(--steel-light);
 }
 
 .water {
     background: var(--water);
+}
+
+.border-water {
+    border-color: var(--water);
 }
 
 .water-light {

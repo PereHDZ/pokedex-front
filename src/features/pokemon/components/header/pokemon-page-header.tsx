@@ -8,11 +8,19 @@ interface Props {
   dexNum: string;
   name: string;
   typeName: string;
+  typeName2?: string;
   loading: boolean;
   setLoading: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
-export function PokemonPageHeader({ dexNum, name, typeName, loading, setLoading }: Props) {
+export function PokemonPageHeader({ 
+  dexNum, 
+  name, 
+  typeName,
+  typeName2,
+  loading, 
+  setLoading 
+}: Props) {
   const num = parseInt(dexNum);
   const prevNum = num > 1 ? num - 1 : undefined;
   const nextNum = num < 1025 ? num + 1 : undefined;
@@ -39,11 +47,13 @@ export function PokemonPageHeader({ dexNum, name, typeName, loading, setLoading 
   };
 
   useEffect(() => {
+    if (!prevNum) setPrevPokemon(null);
+    if (!nextNum) setNextPokemon(null);
     fetchNextAndPrev()
   }, [dexNum])
 
   return (
-    <header className='flex items-center grid grid-cols-3 gap-4'>
+    <header className='flex items-center grid grid-cols-3'>
       <div>
         {prevPokemon && (
           <HeaderNavButton 
@@ -56,12 +66,12 @@ export function PokemonPageHeader({ dexNum, name, typeName, loading, setLoading 
         )}
       </div>
       <div className="flex flex-col border-r p-2 border-l">
-        <div className={`bg-red-100 w-full rounded-md ${typeName}-light`}>
+        <div className={`bg-red-100 w-full rounded-md ${typeName}-light border-2 border-${typeName2 ?? typeName} `}>
           <h1>{name}</h1>
           <span className="text-sm bg-white px-2 rounded-sm text-gray-500">#{dexNum}</span>
         </div>
       </div>
-      <div className="flex justify-end">
+      <div className="flex flex-row justify-center md:justify-end">
         {nextPokemon && (
         <HeaderNavButton 
           prev={false}
