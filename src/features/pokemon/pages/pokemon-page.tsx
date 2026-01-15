@@ -36,6 +36,8 @@ export function PokemonPage() {
 
   if (!pokemon) return;
 
+  console.log('pokemon: ', pokemon);
+
   return (
     <div className="flex flex-col gap-4">
       <Button variant='outline' className="border-0 shadow-0 w-auto self-start" onClick={() => navigate(`${HOME_URL}`)}>
@@ -55,7 +57,8 @@ export function PokemonPage() {
         dexNum={pokemon.dexNum}
         name={pokemon.name.en}
         identification={pokemon.identification}
-        gen={pokemon.gen}      
+        gen={pokemon.gen}
+        typing={pokemon.typing}    
       /> 
     </div>
   )
